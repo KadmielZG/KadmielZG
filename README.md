@@ -4,7 +4,7 @@
 
 <img src="https://i.imgur.com/10hiOdW.png" width="85%" />
 
-### Software Developer | C# | Backend | Mobile 
+### Software Developer | Python | Backend | Mobile 
 
 </div>
 
