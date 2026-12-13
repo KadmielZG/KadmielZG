@@ -22,7 +22,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,docker,python,postgres,git" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,git,linux,django,docker,tensorflow" />
 </p>
 
 ---
